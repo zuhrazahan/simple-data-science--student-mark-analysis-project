@@ -1,0 +1,21 @@
+ the student mark list analysis .
+
+first we find out total mark of subjects
+and take average if it.
+then find out topper in each subject which that Math_Score        105.378939
+                                                English_Score     107.424099
+                                                Science_Score     102.433148
+                                                Attendance        100.000000
+                                                total             315.236186
+                                                average           105.078729
+lower student of each subject    Math_Score         45.060838
+                                English_Score      34.331166
+                                Science_Score      53.609156
+                                Attendance         68.820336
+                                total             133.001159
+                                average            44.333720
+subject wise average calculated
+ that is    Math_Score       75.199347
+            English_Score    70.873287
+            Science_Score    78.024753
+our analysis completed with bar graph with subject and average
